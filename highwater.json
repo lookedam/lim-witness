@@ -1,5 +1,5 @@
 {
- "anchor_version": 136,
+ "anchor_version": 137,
  "lineages": {
   "lim-witness-selftest-20261117": {
    "closed": true,
@@ -46,14 +46,14 @@
   "l-06e9348c67132e00c01e26f632c03435": {
    "epoch": 1,
    "journal": {
-    "hash": "b43fbba1d87bc0a6f7b7f5ab80fadc16ab9ad7d834956b681f99193afd9d3d9f",
-    "seq": 175
+    "hash": "3866dca54b72ffb4466694fe69d21a4ef8f924109f1753d5cc177ffb86570109",
+    "seq": 179
    },
    "registry": {
     "hash": "f2fd0b99af7583dabf5c82bfbe3647a2f0c3cbb7300e561253dd1ab3d96985d5",
     "seq": 2
    },
-   "anchor_version": 133,
+   "anchor_version": 137,
    "decisions": [
     "fb7325d9bad557e42ab16222e6d5a3f5e5079ec6da2025bd28787f7022310752",
     "e577ff7d1a62b09a2a2a760d3b220cfff49c3045ea406d0a99763f0d5ed5ebd5",
@@ -81,7 +81,8 @@
     "1b9658e4dc5906e0b4218b00b16d1006736c979a8b7651fe59e3d591e6c2bb08",
     "cc83679b0645bf465545c0849a66feec53caad72e5d26811fce06b93fab0dec9",
     "174825295d78b7f6734a889e12f9107d0f954973fdf173f78f8196ea53c86758",
-    "b4ddf0e527cf86746807e7e5f65b5ad373f8aec9f295f4510eeeba3b79be06e3"
+    "b4ddf0e527cf86746807e7e5f65b5ad373f8aec9f295f4510eeeba3b79be06e3",
+    "3caf556b04e1e125cee8bd5d4000b3af0024a00226cbe42875694273fff39308"
    ],
    "nonce_commits": [
     "942649dff7a907e3f5f651b3476d3c0b5225d484067ef991460c6f32661e0417",
@@ -110,7 +111,8 @@
     "11146ee7856e55d9695950f5066726d2b26f77064a6d01aff2b6bd262d6bbf53",
     "2cf9f4e45d87a5667c3f3728d192c217e1bc2dd165e247d368f737c9561481fa",
     "d1551622bb19933d2a504677e9e52348dd7e5a55517c3e4ae4b517c162e8b6b3",
-    "c2efc7f14c1a24d896c09c4354b79518e9d247c7bdbb448f6f5dddd46b9a189e"
+    "c2efc7f14c1a24d896c09c4354b79518e9d247c7bdbb448f6f5dddd46b9a189e",
+    "fa65fda1553e02112eb81409861e2faa7b7c1a56ddfea429aae26d92a59bf1f9"
    ]
   }
  },
