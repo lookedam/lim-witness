@@ -1,5 +1,5 @@
 {
- "anchor_version": 133,
+ "anchor_version": 134,
  "lineages": {
   "lim-witness-selftest-20261117": {
    "closed": true,
@@ -116,9 +116,9 @@
  },
  "ledger_heads": {
   "lim-meryl-ledger-v1": {
-   "seq": 105,
-   "head": "3e7e718c4e4e2f5dda503a54507345a5a6be966042fd0748454b10a43c187a19",
-   "anchor_version": 132,
+   "seq": 106,
+   "head": "c30e2e0c95eb906b4d9ba4635e30afa70fce373d1dafae6b21fe7185c916e02d",
+   "anchor_version": 134,
    "request_ids": [
     "n-e0b90f74eb9b6d5bff3c7a5e0fd3ffb1",
     "n-1966ef2f0a497dd085e6c4df02e1dc5c",
@@ -218,7 +218,8 @@
     "n-305ba831ba394c8d78c90a17ddd88e68",
     "n-0d6206a2ae1c5856c05a8ffa4a2ab2d8",
     "n-7d72a54edc49e7f3bcd941a8c6c0700a",
-    "n-1e1839e02fe238b1be424d4b1c3dce0a"
+    "n-1e1839e02fe238b1be424d4b1c3dce0a",
+    "n-fa7461d077e2309b6497a7ba05f1d145"
    ]
   }
  }
